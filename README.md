@@ -61,8 +61,8 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/p53han/saas-app.git
-cd saas-app
+git clone https://github.com/p53han/saas-nextjs-supabase-app.git
+cd saas-nextjs-supabase-app
 ```
 
 **Installation**
